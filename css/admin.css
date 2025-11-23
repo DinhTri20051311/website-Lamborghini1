@@ -1,0 +1,31 @@
+body {
+  background-color: #000;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.sidebar {
+  border-right: 2px solid rgba(255, 193, 7, 0.3);
+}
+
+.sidebar a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #fff !important;
+  transform: translateX(4px);
+}
+
+.nav-link.active {
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.bg-dark {
+  background-color: #111 !important;
+}
+
+h3, h4 {
+  color: #ffc107;
+}

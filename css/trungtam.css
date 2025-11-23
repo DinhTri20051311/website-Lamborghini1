@@ -1,0 +1,116 @@
+/* ================================
+   🔶 TRANG TRUNG TÂM DỊCH VỤ – PHONG CÁCH LAMBORGHINI
+   Chủ đạo: Đen (#0a0a0a), Cam (#FF8000), Trắng ngà (#F5F5F5)
+================================ */
+
+/* Reset margin & padding mặc định */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Khung tổng trang --- */
+.tongtrungtam {
+  width: 90%;
+  margin: 3% auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3%;
+  font-family: 'Montserrat', sans-serif;
+  color: #F5F5F5;              /* chữ trắng ngà dịu mắt */
+}
+
+/* --- Khu vực ảnh trung tâm (banner) --- */
+.anhtrungtam {
+  margin-bottom: 3%;
+  width: 100%;
+  text-align: center;
+}
+
+.anhtrungtam img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;          /* bo góc nhẹ */
+  box-shadow: 0 0 25px rgba(255, 128, 0, 0.25); /* ánh sáng cam nhẹ */
+}
+
+/* --- Khung nội dung chính --- */
+.noidung-trungtam {
+  width: 88%;
+  margin: 0 auto;
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.6;
+  background: #111;             /* nền xám đen mềm */
+  padding: 2.5%;
+  border-radius: 10px;
+  border: 1px solid #222;
+  box-shadow: 0 0 20px rgba(255, 128, 0, 0.15);
+}
+
+/* --- Tiêu đề chính --- */
+.tieude-trungtam {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2%;
+  color: #FF8000;               /* cam Lamborghini */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-left: 6px solid #FF8000;
+  padding-left: 10px;
+}
+
+/* --- Địa chỉ, email, hotline --- */
+.noidung-trungtam .diachi, 
+.noidung-trungtam .email {
+  margin-bottom: 1.8%;
+  font-size: 1rem;
+  color: #DDD;
+}
+
+/* --- Phụ đề (các mục nhỏ) --- */
+.phude {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 3% 0 1.5% 0;
+  color: #FFD700;               /* vàng kim nhẹ */
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* --- Nội dung đoạn văn --- */
+.noidung-trungtam p {
+  margin-bottom: 1.2%;
+  color: #CCC;
+  line-height: 1.7;
+}
+
+/* --- Hiệu ứng hover nhẹ cho các link trong nội dung --- */
+.noidung-trungtam a {
+  color: #FF8000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.noidung-trungtam a:hover {
+  color: #FFD700;               /* vàng kim khi hover */
+}
+
+/* --- Responsive cho tablet & mobile --- */
+@media (max-width: 768px) {
+  .noidung-trungtam {
+    width: 95%;
+    padding: 4%;
+  }
+
+  .tieude-trungtam {
+    font-size: 1.5rem;
+  }
+
+  .phude {
+    font-size: 1.1rem;
+  }
+}

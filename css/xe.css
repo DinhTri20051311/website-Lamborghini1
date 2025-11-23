@@ -1,0 +1,91 @@
+/* ====== Giao diện danh sách xe ====== */
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Banner đầu trang */
+.banner-top img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255, 193, 7, 0.15);
+}
+
+/* Grid hiển thị xe */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+/* Thẻ xe */
+.product-card .card {
+  background: #111;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.product-card .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 18px rgba(255, 193, 7, 0.3);
+}
+
+/* Ảnh xe */
+.card-img-top {
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Nội dung card */
+.card-body {
+  padding: 15px 18px;
+}
+
+.card-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: #ffc107;
+  letter-spacing: 0.5px;
+}
+
+.card-body p {
+  color: #f44336;
+  font-weight: 700;
+}
+
+/* Nút thêm vào giỏ */
+.btn-dark {
+  background-color: #000;
+  border: 1px solid #ffc107;
+  color: #ffc107;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn-dark:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Tiêu đề danh mục */
+h4 {
+  background: linear-gradient(90deg, #ffe259, #ffa751);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border-left: 4px solid #ffc107;
+  padding-left: 10px;
+  margin-left: 12px;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
